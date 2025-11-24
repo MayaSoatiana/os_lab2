@@ -1,0 +1,244 @@
+\section{Исходная программа}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*os.h*,captionpos=b]{inc/include/os.h}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*os.cpp*,captionpos=b]{inc/src/os.cpp}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*threaddata.h*,captionpos=b]{inc/include/thread_data.h}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*points.h*,captionpos=b]{inc/include/points.h}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*points.cpp*,captionpos=b]{inc/src/points.cpp}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*trianglesearch.cpp*,captionpos=b]{inc/src/triangle_search.cpp}
+\end{center}
+
+\begin{center}
+\lstinputlisting[language=C++,caption=*main.cpp*,captionpos=b]{inc/main.cpp}
+\end{center}
+\section{Системные вызовы}
+
+\begin{verbatim}
+execve("./triangle.exe", ["./triangle.exe", "4", "50"], 0x7fff7bf24fe0 /* 24 vars */) = 0
+mmap(NULL, 584, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faffd000
+arch_prctl(ARCH_SET_FS, 0x7e75faffd180) = 0
+set_tid_address(0x4a24f8)               = 716
+gettid()                                = 716
+gettid()                                = 716
+gettid()                                = 716
+gettid()                                = 716
+brk(NULL)                               = 0x2b438000
+brk(0x2b43a000)                         = 0x2b43a000
+mmap(0x2b438000, 4096, PROT_NONE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x2b438000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faffc000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faffb000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faffa000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff9000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff8000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff7000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff6000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff5000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff3000
+sched_getaffinity(0, 128, [0 1 2 3 4 5 6 7]) = 8
+getpid()                                = 716
+getpid()                                = 716
+uname({sysname="Linux", nodename="DESKTOP-PDV0EPV", ...}) = 0
+getcwd("/mnt/d/MAI-year2/os/os_lab2/build", 4096) = 34
+readlink("triangle.exe", 0x7ffd4bb57350, 4096) = -1 EINVAL (Invalid argument)
+getcwd("/mnt/d/MAI-year2/os/os_lab2/build", 4097) = 34
+open("/proc/self/mountinfo", O_RDONLY|O_LARGEFILE) = 3
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff2000
+read(3, "57 80 0:29 / /usr/lib/modules/6."..., 1024) = 1024
+read(3, "red:14 - devtmpfs none rw,size=1"..., 1024) = 1024
+read(3, "upperdir=/system/rw/upper,workdi"..., 1024) = 1024
+read(3, "ed:29 - tracefs tracefs rw\n137 1"..., 1024) = 515
+read(3, "", 1024)                       = 0
+close(3)                                = 0
+munmap(0x7e75faff2000, 4096)            = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff1000
+mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75fafed000
+getcwd("/mnt/d/MAI-year2/os/os_lab2/build", 4096) = 34
+munmap(0x7e75fafed000, 16384)           = 0
+getcwd("/mnt/d/MAI-year2/os/os_lab2/build", 4096) = 34
+open("/proc/self/mountinfo", O_RDONLY|O_LARGEFILE) = 3
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75faff0000
+read(3, "57 80 0:29 / /usr/lib/modules/6."..., 1024) = 1024
+read(3, "red:14 - devtmpfs none rw,size=1"..., 1024) = 1024
+read(3, "upperdir=/system/rw/upper,workdi"..., 1024) = 1024
+read(3, "ed:29 - tracefs tracefs rw\n137 1"..., 1024) = 515
+read(3, "", 1024)                       = 0
+close(3)                                = 0
+munmap(0x7e75faff0000, 4096)            = 0
+ioctl(0, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+ioctl(1, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+ioctl(2, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+ioctl(0, TIOCGPGRP, [713])              = 0
+getpgid(0)                              = 713
+fstat(0, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0     
+fstat(1, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0     
+fstat(2, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0     
+ioctl(0, TIOCGWINSZ, {ws_row=16, ws_col=72, ws_xpixel=0, ws_ypixel=0}) = 0
+ioctl(0, TCSETS, {c_iflag=, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ECHOE|ECHOK|ECHOCTL|ECHOKE, ...}) = 0     
+                                                                   dup(0)                                  = 3
+                                      munmap(0x7e75faff1000, 8192)            = 0
+         socket(AF_VSOCK, SOCK_STREAM|SOCK_CLOEXEC, 0) = 4
+                                                          bind(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_ANY, svm_port=VMADDR_PORT_ANY, svm_flags=0}, 16) = 0
+              getsockname(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_ANY, svm_port=0x9eaaddb4, svm_flags=0}, [16]) = 0
+                                              listen(4, 4)              
+              = 0
+                 access("/run/WSL/329_interop", F_OK)    = 0
+                                                            socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 5
+                                    connect(5, {sa_family=AF_UNIX, sun_path="/run/WSL/329_interop"}, 110) = 0
+                                     mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75fafef000
+                                                       open("/proc/cmdline", O_RDONLY|O_LARGEFILE) = 6
+                              mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75fafee000
+                                               readv(6, [{iov_base="initrd=\\initrd.img WSL_ROOT_INIT"..., iov_len=4095}, {iov_base="", iov_len=1024}], 2) = 145
+                readv(6, [{iov_base="", iov_len=3950}, {iov_base="", iov_len=1024}], 2) = 0
+                   lseek(6, 0, SEEK_CUR)                   = 145        
+                                                                close(6)                                = 0
+                                   munmap(0x7e75fafee000, 4096)         
+   = 0
+      munmap(0x7e75fafef000, 16384)           = 0
+                                                 write(5, "\10\0\0\0\246\0\0\0\1\0\0\0\264\335\252\236\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 166) = 166
+      poll([{fd=4, events=POLLIN}], 1, 10000) = 1 ([{fd=4, revents=POLLIN}])
+    accept4(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_HOST, svm_port=0xc373b658, svm_flags=0}, [16], SOCK_CLOEXEC) = 6
+                                               poll([{fd=4, events=POLLIN}], 1, 10000) = 1 ([{fd=4, revents=POLLIN}])
+                                             accept4(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_HOST, svm_port=0xc373b659, svm_flags=0}, [16], SOCK_CLOEXEC) = 7
+                poll([{fd=4, events=POLLIN}], 1, 10000) = 1 ([{fd=4, revents=POLLIN}])
+              accept4(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_HOST, svm_port=0xc373b65a, svm_flags=0}, [16], SOCK_CLOEXEC) = 8
+                                                         poll([{fd=4, events=POLLIN}], 1, 10000) = 1 ([{fd=4, revents=POLLIN}])
+                                                       accept4(4, {sa_family=AF_VSOCK, svm_cid=VMADDR_CID_HOST, svm_port=0xc373b65b, svm_flags=0}, [16], SOCK_CLOEXEC) = 9
+                          close(4)                                = 0   
+                                                                     rt_sigprocmask(SIG_BLOCK, [INT WINCH], NULL, 8) = 0
+                                                signalfd4(-1, [INT WINCH], 8, 0)        = 4
+                   poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=9, revents=POLLIN}])
+                                  recvfrom(9, "\v\0\0\0 \0\0\0\0\0\0\0", 12, MSG_WAITALL, NULL, NULL) = 12
+                                  recvfrom(9, "\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 20, 0, NULL, NULL) = 20
+                                         poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                                                        mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7e75fafef000
+  read(7, "\33[6n", 4096)                 = 4
+                                             write(1, "\33[6n", 4)                   = 4
+                poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=0, revents=POLLIN}])
+                               read(0, "\33[16;66R", 4096)             = 8
+  write(6, "\33[16;66R", 8)               = 8
+                                             poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                                                            read(7, "\33[?9001h\33[?1004h", 4096)   = 16
+                                write(1, "\33[?9001h\33[?1004h", 16)    = 16
+    poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                   read(7, "\33[m\33]0;D:\\MAI-year2\\os\\os_lab2\\b"..., 4096) = 56
+            write(1, "\33[m\33]0;D:\\MAI-year2\\os\\os_lab2\\b"..., 56) = 56
+    poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 2 ([{fd=0, revents=POLLIN}, {fd=7, revents=POLLIN}])
+                                           read(0, "\33[I", 4096)                  = 3
+              write(6, "\33[I", 3)                    = 3
+                                                         read(7, "Generat", 4096)                = 7
+                            write(1, "Generat", 7Generat)               
+   = 7
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\r\n\33[15;72Hted 50 points\r", 4096) = 24
+                                                                       write(1, "\r\n\33[15;72Hted 50 points\r", 24                            t) = 24points
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\nUsing 4 threads\r", 4096)    = 17       
+                                                                 write(1, "\nUsing 4 threads\r", 17
+)     = 17                 Using 4 threads
+          poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                         read(7, "\nThread 3 completed. Maximum are"..., 4096) = 49
+           write(1, "\nThread 3 completed. Maximum are"..., 49
+                                                              Thread 3 c) = 49ed. Maximum area found: 15841.8
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\nThread 4 completed. Maximum are"..., 4096) = 49
+       write(1, "\nThread 4 completed. Maximum are"..., 49
+                                                          Thread 4 compl) = 49Maximum area found: 13203.2
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\n", 4096)                     = 1        
+                                                                write(1, "\n", 1
+        )                       = 1
+                                   poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                                                  read(7, "Thread 2 completed. Maximum area"..., 4096) = 48
+                                   write(1, "Thread 2 completed. Maximum) = 48..., 48Thread 2 completed. Maximum area found: 18546.5
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\nThread 1 completed. Maximum are"..., 4096) = 49
+       write(1, "\nThread 1 completed. Maximum are"..., 49
+                                                          Thread 1 compl) = 49Maximum area found: 19749.1
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                     read(7, "\n", 4096)                     = 1        
+                                                                write(1, "\n", 1
+        )                       = 1
+                                   poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                                                  read(7, "\n=== RESULTS ===\r", 4096)    = 17
+                      write(1, "\n=== RESULTS ===\r", 17
+)     = 17                                              === RESULTS === 
+          poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                         read(7, "\nMaximum triangle area: 19749.13"..., 4096) = 37
+           write(1, "\nMaximum triangle area: 19749.13"..., 37
+                                                              Maximum tr) = 37 area: 19749.138172
+      poll([{fd=0, events=POLLIN}, {fd=7, events=POLLIN}, {fd=8, events=POLLIN}, {fd=9, events=POLLIN}, {fd=4, events=POLLIN}], 5, -1) = 3 ([{fd=7, revents=POLLIN}, {fd=8, revents=POLLIN}, {fd=9, revents=POLLIN}])   
+                                                                     read(7, "\nPoints forming the triangle:\r", 4096) = 30
+                                                   write(1, "\nPoints forming the triangle:\r", 30
+) = 30                    Points forming the triangle:
+      read(8, "", 4096)                       = 0
+                                                 recvfrom(9, "\t\0\0\0\20\0\0\0\300\372\177\204", 12, MSG_WAITALL, NULL, NULL) = 12
+                                                           recvfrom(9, "\0\0\0\0", 4, 0, NULL, NULL) = 4
+                                shutdown(6, SHUT_WR)                    
+= 0
+   poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                                  read(7, "\nPoint 2: (91.091068, -46.080860"..., 4096) = 45
+                    write(1, "\nPoint 2: (91.091068, -46.080860"..., 45 
+                                                                       P) = 45: (91.091068, -46.080860, 97.258653)
+      shutdown(6, SHUT_WR)                    = 0
+                                                 poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+        read(7, "\nPoint 24: (-39.341916, 84.60257"..., 4096) = 47      
+                                                                  write(1, "\nPoint 24: (-39.341916, 84.60257"..., 47
+                                             Point 24: (-39.341916, 84.6) = 47 -91.159929)
+      shutdown(6, SHUT_WR)                    = 0
+                                                 poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+        read(7, "\nPoint 32: (-82.578271, -71.5206"..., 4096) = 47      
+                                                                  write(1, "\nPoint 32: (-82.578271, -71.5206"..., 47
+                                             Point 32: (-82.578271, -71.) = 47, 62.829704)
+      shutdown(6, SHUT_WR)                    = 0
+                                                 poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+        read(7, "\nExecution time: 5 ms\r", 4096) = 22
+                                                      write(1, "\nExecution time: 5 ms\r", 22
+) = 22               Execution time: 5 ms
+      shutdown(6, SHUT_WR)                    = 0
+                                                 poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+        read(7, "\33[?9001l\33[?1004l\n", 4096) = 17
+                                                    write(1, "\33[?9001l\33[?1004l\n", 17
+                 )  = 17
+                        shutdown(6, SHUT_WR)                    = 0     
+                                                                   poll([{fd=-1}, {fd=7, events=POLLIN}, {fd=-1}, {fd=-1}, {fd=-1}], 5, -1) = 1 ([{fd=7, revents=POLLIN}])
+                          read(7, "", 4096)                       = 0   
+                                                                     shutdown(6, SHUT_WR)                    = 0
+                                        close(4)                        
+        = 0
+           close(5)                                = 0
+                                                      close(9)          
+                      = 0
+                         close(8)                                = 0    
+                                                                    close(7)                                = 0
+                                       close(6)                         
+       = 0
+_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+close(3)                                = 0
+munmap(0x7e75faff3000, 8192)            = 0
+munmap(0x7e75faff5000, 4096)            = 0
+munmap(0x7e75faff6000, 4096)            = 0
+munmap(0x7e75faff7000, 4096)            = 0
+munmap(0x7e75faff8000, 4096)            = 0
+munmap(0x7e75faff9000, 4096)            = 0
+munmap(0x7e75faffa000, 4096)            = 0
+munmap(0x7e75faffb000, 4096)            = 0
+munmap(0x7e75faffc000, 4096)            = 0
+exit_group(0)                           = ?
++++ exited with 0 +++
+\end{verbatim}
